@@ -1,5 +1,7 @@
 # Job Scout
 
+[![CI](https://github.com/AlidarxD/job-scout/actions/workflows/ci.yml/badge.svg)](https://github.com/AlidarxD/job-scout/actions/workflows/ci.yml)
+
 Job Scout pulls vacancies from **Kazakhstan job boards** and from **employer and remote-job feeds worldwide**. It merges duplicates across sources and extracts the facts that decide whether you can actually apply: citizenship rules, required languages, remote country limits, visa sponsorship and real seniority. Each vacancy is scored 0–10 against a saved candidate profile. Every rejected vacancy comes with a written reason.
 
 ```
